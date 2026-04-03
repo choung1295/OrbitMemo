@@ -1,0 +1,145 @@
+/* =============================================
+   Orbit Memo — Theme Variables
+   Usage: apply data-theme attribute to <html>
+   e.g. <html data-theme="sage-green">
+   ============================================= */
+
+/* ── 공통 고정값 ── */
+:root {
+  --text-primary:   #2d2d2d;
+  --text-secondary: #6b6b6b;
+  --text-muted:     #9e9e9e;
+  --text-placeholder: #b0b8b0;
+  --text-stack:     var(--text-primary);
+
+  --font-editor: 'Pretendard', 'Noto Sans KR', sans-serif;
+  --font-ui:     'Pretendard', 'Noto Sans KR', sans-serif;
+
+  --font-size-editor: 15px;
+  --font-size-ui:     13px;
+  --line-height-editor: 1.8;
+  --letter-spacing-editor: 0.02em;
+  --word-spacing-editor: 0.05em;
+
+  --border-radius-sm: 6px;
+  --border-radius-md: 10px;
+
+  --scrollbar-thumb: rgba(0,0,0,0.15);
+  --scrollbar-track: transparent;
+}
+
+/* ── Sage Green ── */
+[data-theme="sage-green"] {
+  --bg-editor:       #f0f5ee;
+  --bg-sidebar:      #eaf1e7;
+  --bg-panel:        #eaf1e7;
+  --bg-item-hover:   #ddebd8;
+  --bg-item-active:  #d6e8d0;
+  --bg-toolbar:      #e2ede0;
+  --bg-button:       #c8dfc2;
+  --bg-button-hover: #b8d4b0;
+
+  --border-color:    #d0e4ca;
+  --divider-color:   #cde0c6;
+
+  --accent:          #5a9e6f;
+  --accent-hover:    #4a8e5f;
+}
+
+/* ── Warm Sand ── */
+[data-theme="warm-sand"] {
+  --bg-editor:       #f3efe8;
+  --bg-sidebar:      #ede8e0;
+  --bg-panel:        #ede8e0;
+  --bg-item-hover:   #e2dace;
+  --bg-item-active:  #ddd5c5;
+  --bg-toolbar:      #e6e0d6;
+  --bg-button:       #d4c9b5;
+  --bg-button-hover: #c8bca6;
+
+  --border-color:    #ddd5c5;
+  --divider-color:   #d8cfc0;
+
+  --accent:          #a07850;
+  --accent-hover:    #8a6640;
+}
+
+/* ── Lavender ── */
+[data-theme="lavender"] {
+  --bg-editor:       #f0ecf8;
+  --bg-sidebar:      #eae6f2;
+  --bg-panel:        #eae6f2;
+  --bg-item-hover:   #dfd8ee;
+  --bg-item-active:  #d8d0ea;
+  --bg-toolbar:      #e2dced;
+  --bg-button:       #ccc2e2;
+  --bg-button-hover: #bdb0d8;
+
+  --border-color:    #d5cce8;
+  --divider-color:   #d0c8e4;
+
+  --accent:          #7a62b8;
+  --accent-hover:    #6a52a8;
+}
+
+/* ── Warm Beige ── */
+[data-theme="warm-beige"] {
+  --bg-editor:       #f3efe6;
+  --bg-sidebar:      #ece7dc;
+  --bg-panel:        #ece7dc;
+  --bg-item-hover:   #e2dace;
+  --bg-item-active:  #ddd5c3;
+  --bg-toolbar:      #e6e0d4;
+  --bg-button:       #d4c9b0;
+  --bg-button-hover: #c8bc9e;
+
+  --border-color:    #ddd5c0;
+  --divider-color:   #d8cfbc;
+
+  --accent:          #9a7c50;
+  --accent-hover:    #846840;
+}
+
+/* ── Light Blue ── */
+[data-theme="light-blue"] {
+  --bg-editor:       #ecf3f9;
+  --bg-sidebar:      #e4eef6;
+  --bg-panel:        #e4eef6;
+  --bg-item-hover:   #d8e8f4;
+  --bg-item-active:  #cde0f0;
+  --bg-toolbar:      #dce8f2;
+  --bg-button:       #bcd4ea;
+  --bg-button-hover: #aac8e0;
+
+  --border-color:    #c8dcea;
+  --divider-color:   #c2d8e8;
+
+  --accent:          #4a7ea8;
+  --accent-hover:    #3a6e98;
+}
+
+/* ── Dark Mode ── */
+[data-mode="dark"] {
+  --bg-editor:        #191b1c;
+  --bg-sidebar:       #191b1c;
+  --bg-panel:         #191b1c;
+  --bg-item-hover:    #2a2d2e;
+  --bg-item-active:   #313536;
+  --bg-toolbar:       #17191a;
+  --bg-button:        #2e3132;
+  --bg-button-hover:  #383c3d;
+
+  --border-color:     #4a4e50;
+  --divider-color:    #444849;
+
+  --text-primary:     #d8ddd8;
+  --text-secondary:   #a7ada7;
+  --text-muted:       #606460;
+  --text-placeholder: #4a4e4a;
+  --text-stack:       #cfd5cf;
+
+  --accent:           #7db88a;
+  --accent-hover:     #6daa7a;
+
+  --scrollbar-thumb:  rgba(255,255,255,0.12);
+}

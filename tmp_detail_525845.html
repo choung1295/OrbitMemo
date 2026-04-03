@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="ko" xmlns="http://www.w3.org/1999/xhtml">
+
+<head>
+	
+	<title>상가114</title>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<meta http-equiv="Content-Script-Type" content="text/javascript" />
+	<meta http-equiv="Content-Style-Type" content="text/css" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, target-densitydpi=medium-dpi">
+	<meta name="format-detection" content="telephone=no, address=no, email=no" />
+	<meta name="description"
+        content="On-line과 Off-line상에서 상가 개발, 분양, 임대, 오프닝, 상가 관리, 전문인력 구인/구직에 이르기까지 상가 분야에 특화된 업무를 다루고 있는 상가분양안내 전문 서비스"/>
+  	<meta name="keywords" content="상가114, 상가, 구인, 구직, 분양, 분양상가, 상가분양, 매물, 매매, 상가114TV, 상가TV"/>
+	<meta name="author" content="(주)Nton"/>
+	
+	<meta name="naver-site-verification" content="d1bc1a9c895bddeb629cb0f7feb18fc62b8d3414" />
+	
+	<meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.sangga114.co.kr/">
+    <meta property="og:title" content="상가114">
+   	<meta property="og:image" content="common/images/ico_logo.svg">
+    <meta property="og:description" content="상가114 대한민국 상가 다 모였다!! 상가분양 안내 전문사이트 상가114입니다.">
+    <meta property="og:site_name" content="상가114">
+    <meta property="og:locale" content="ko_KR">
+	
+	<!-- Google Tag Manager -->
+	<script>
+		(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+		new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+		j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+		'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+		})(window,document,'script','dataLayer','GTM-WJSJ58TT');
+	</script>
+	<!-- End Google Tag Manager -->
+	
+	<script async src="https://www.googletagmanager.com/gtag/js?id=UA-217466764-1"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag() {dataLayer.push(arguments);}
+	    gtag('js', new Date());
+	    gtag('config', 'UA-217466764-1');
+    </script>
+	<!-- 웹 파비콘 선언 -->
+	<link rel="shortcut icon" type="image/x-icon" href="/common/images/favicon.ico" >
+	<!-- 웹 아이콘 선언 END -->
+	
+	<!-- 공통 css 선언 -->
+	<link rel="stylesheet" href="/common/css/reset.css">  
+	<link rel="stylesheet" href="/common/css/style.css">  
+	<link rel="stylesheet" href="/common/css/common.css">  
+	<link rel="stylesheet" href="/common/css/layout.css">
+    <link rel="stylesheet" href="/common/css/contents.css">
+	<link rel="stylesheet" href="/common/css/mediaquery.css">    
+	<!-- 공통 css 선언 END-->
+
+	<!-- 공통 script 선언 -->
+	<script src="/common/js/jquery-3.5.1.min.js" type="text/javascript" ></script>
+	<script src="/common/js/ie.js" type="text/javascript"></script>
+	<script src="/common/js/common.js" type="text/javascript"></script>
+	<script src="/common/js/script.js" type="text/javascript"></script>
+	<script src="/common/js/util.js" type="text/javascript" ></script>
+	<script src="/common/js/util_sweetalert.js" type="text/javascript"></script>
+	<script src="/common/js/util_ajax.js" type="text/javascript"></script>
+	<script src="/common/js/daum.js" type="text/javascript"></script>
+	<script src="/common/js/map.js" type="text/javascript"></script>
+	<script src="/common/js/map_sales.js" type="text/javascript"></script>
+	<!-- 공통 script 선언 END -->
+
+	<!-- 공통 plugin 선언 -->
+	<link rel="stylesheet" href="/common/js/plugin/jqueryui/jquery-ui.css">
+	<script type="text/javascript" src="/common/js/plugin/jqueryui/jquery-ui.js"></script>
+	<script type="text/javascript" src="/common/js/plugin/datetimepicker/jquery.datetimepicker.js"></script>
+	<link rel="stylesheet" href="/common/js/plugin/datetimepicker/jquery.datetimepicker.css">
+	<script type="text/javascript" src="/common/js/plugin/swiper/swiper.js"></script>
+	<link rel="stylesheet" href="/common/js/plugin/swiper/swiper.css">
+	<link rel="stylesheet" href="/common/js/plugin/sweetalert/sweetalert.css">
+    <script type="text/javascript" src="/common/js/plugin/sweetalert/sweetalert.min.js"></script>
+    <script type="text/javascript" src="/common/js/plugin/sumoselects/jquery.sumoselect.min.js"></script>
+    <link rel="stylesheet" href="/common/js/plugin/sumoselects/sumoselect.min.css"/>
+    <script type="text/javascript" src="/common/js/plugin/sumoselects/sumoselect.helper.js"></script>
+    <link rel="stylesheet" href="/common/js/plugin/summernote/summernote-lite.css"/>
+    <script type="text/javascript" src="/common/js/plugin/summernote/summernote-lite.js"></script>
+    <script type="text/javascript" src="/common/js/plugin/summernote/summernote_helper.js"></script>
+    <link rel="stylesheet" href="/common/js/plugin/slick/slick.css" >
+    <script type="text/javascript" src="/common/js/plugin/slick/slick.min.js"></script>
+    <script type="text/javascript" src="https://spi.maps.daum.net/imap/map_js_init/postcode.v2.js"></script>
+    
+    <script type="text/javascript" src="//dapi.kakao.com/v2/maps/sdk.js?appkey=a1953d80a033b7adcaafe70e2f200e83&amp;libraries=services,clusterer,drawing"></script>
+    
+         
+	<!-- 공통 plugin 선언 END -->
+    
+	<!-- 구글폰트아이콘 -->
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,200,0,0" />
+</head>
+<body>	
+	
+	<!-- 공통 헤더 선언 -->
+	
+<header>
+	
+		<ul class="topUtill">
+		    <li><a class="login" href="/login">로그인</a></li>
+		    <li><a class="join" href="/account/join_agree">회원가입</a></li>
+		    <!--<li><a class="join" href="마이페이지_정보수정.html">마이페이지</a></li>-->
+		</ul>
+	
+	
+	<div class="header_wrap">
+	    <div class="container">
+	        <h1><a href="/">상가114</a></h1>
+	        <nav class="nav_pc">
+	            <a href="/document/news_column">뉴스/칼럼</a>
+	            <a href="/enter/enter_list">분양상가</a>
+				<div class="h_ani_box">
+					<!-- <a href="/sangga/sangga_list">일반상가</a> -->
+					<a href="/sangga/sangga_list">권리금 상가</a>
+				</div><!-- h_ani_box -->
+	            <!-- <a href="/sangga/sangga_list">일반상가</a> -->
+	            <a href="/document/real_estate_list">매물정보</a>
+	            <a href="/person/person_list">구인/구직</a>
+	            <a href="/webzine/webzine_main">e뉴스</a>
+	            <a href="/sangga_tv/sangga_tv_list">상가114TV</a>
+	            <a href="/estate/estate_sns_list">부동산SNS</a>
+	            <a href="/estate/estate_site">부동산정보</a>
+	        </nav>
+	    </div>
+	    <a class="btn_Momenu">모바일버튼열기
+			<span></span>
+			<span></span>
+			<span></span>
+		</a>
+	</div>
+
+	<div class="moGnbWrap">
+		
+        <div class="moGnbtop">
+            <div class="loginBefore">
+                <a href="/login">로그인</a>
+                <a href="/account/join_agree">회원가입</a>
+            </div>
+            <div class="moGnbCLose">
+                <button type="button" alt="닫기" title="닫기" >
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+		
+		
+
+		<nav class="moGnb">
+			<ul class="depth1">
+				<li><a href="/document/news_column">뉴스/칼럼</a></li>
+				<li><a href="/enter/enter_list">분양상가</a></li>
+				<li class="hm_ani_box">
+					<!-- <a href="/sangga/sangga_list">일반상가</a> -->
+					<a href="/sangga/sangga_list">권리금 상가</a>
+				</li>
+				<!-- <li><a href="/jumpo/sangga_list">일반상가</a></li> -->
+				<li><a href="/document/real_estate_list">매물정보</a></li>
+				<li><a href="/person/person_list">구인/구직</a></li>
+				<li><a href="/webzine/webzine_main">e뉴스</a></li>
+				<li><a href="/sangga_tv/sangga_tv_list">상가114TV</a></li>
+				<li><a href="/estate/estate_sns_list">부동산SNS</a></li>
+				<li><a href="/estate/estate_site">부동산정보</a></li>
+			</ul>
+		</nav>
+	</div>
+
+</header>
+
+	<script>
+		$(document).ready(function () {
+			$('.h_ani_box').slick({
+				slidesToShow: 1,
+				slidesToScroll: 1,
+				arrows: false,
+				autoplay: true,
+				vertical: true,
+				autoplaySpeed: 3000,
+				infinite: true,
+				dots: false
+			});
+
+			$('.hm_ani_box').slick({
+				slidesToShow: 1,
+				slidesToScroll: 1,
+				arrows: false,
+				autoplay: true,
+				vertical: true,
+				autoplaySpeed: 3000,
+				infinite: true,
+				dots: false
+			});
+		});
+	</script>
+
+
+	<div class="ad_banner pcList">
+	  <div class="container ">
+	      <a id="commonTopBannerNew" data-seq="886" href="javascript:bannerClickProgress(&#39;1120&#39;,&#39;https://www.sangga114.co.kr/information/company_notice_detail?uid=234&#39;);">
+			<!--<img th:src="${pageTopBanner.url}" >-->
+	        <img src="/images/4a124552-031b-48d0-9a96-267b9fb3495a" onerror='this.src="../common/images/202304121402056881988667891.jpg"'>
+	      </a>
+	  </div>
+	</div>
+	<div class="ad_banner mobileBannerArea">
+	  <div class="container ">
+	      <a id="commonTopBannerNew" data-seq="886" href="javascript:bannerClickProgress(&#39;1134&#39;,&#39;https://www.sangga114.co.kr/person/person_detail?no=525845&#39;);">
+	        <img src="/images/36a7ad15-5193-4de8-8f09-4def75864582" >
+	      </a>
+	  </div>
+	</div>
+
+
+	<div class="wrap">
+		<!--<th:block th:replace="thymeleaf/fragments/layout_nav :: navFragment"></th:block>-->
+		<!-- 공통 메뉴 선언 -->
+		<!-- 각 페이지별 section contents 선언 -->
+		
+
+    <style>
+      .nocopy {
+        -webkit-user-select: none;
+        -moz-user-select: none;
+        -ms-user-select: none;
+        user-select: none;
+      }
+    </style>
+
+    <section class="nocopy">
+      <ul class="sub_nav sub_list_nav">
+        <li class="on"><a href="/person/person_list">구인</a></li>
+        <li><a href="/job/job_list">구직</a></li>
+      </ul>
+
+      <div class="container">
+        <h2 class="tit">구인</h2>
+        <div class="detail_info">
+		  <input type="hidden" id="lat" value="37.24681720599175">
+		  <input type="hidden" id="lng" value="127.12029554280257">
+          <table>
+            <colgroup>
+              <col width="15%">
+              <col width="35%">
+              <col width="15%">
+              <col width="35%">
+            </colgroup>
+            <tbody>
+            <tr>
+              <th>현장명</th>
+              <td class="double-item" id="sname">라피아노 용인공세</td>
+              <th>분류</th>
+              <td>기타</td>
+            </tr>
+            <tr>
+              <th>담당자</th>
+              <td class="double-item">단일 본부</td>
+              <th>소재지</th>
+              <td class="input-number">경기도 용인시 기흥구 탑실로 157 (라피아노 용인공세)</td>
+            </tr>
+            <tr>
+              <th>전화</th>
+              
+              <td class="double-item">1833-8807</td>
+              <th>핸드폰</th>
+              
+              <td class="double-item">1833-8807</td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="detail_info">
+          <table>
+            <colgroup>
+              <col width="15%">
+              <col width="35%">
+              <col width="15%">
+              <col width="35%">
+            </colgroup>
+            <tbody>
+            <tr>
+              <th>업무</th>
+              <td class="double-item">분양</td>
+              <th>업무내용</th>
+              <td class="double-item">분양 상담</td>
+            </tr>
+            <tr>
+              <th>나이</th>
+              <td class="double-item">~</td>
+              <th>성별</th>
+			  
+                  
+                  
+	              <td class="double-item">무관</td>
+              
+            </tr>
+            <tr>
+              <th>응시요건</th>
+              <td class="double-item">1년이상</td>
+              <th>모집인원</th>
+              <td class="double-item">0명</td>
+            </tr>
+            <tr>
+              <th>등록일자</th>
+              <!--<td class="double-item" th:text="${#temporals.format(form.dates, 'yyyy-MM-dd hh:mm:ss')}">2023-05-14 02:22:18</td>-->
+              <td class="double-item">2026-03-26</td>
+              <th>모집기간</th>
+              <td class="double-item">2026-03-25 ~ 2026-04-05</td>
+            </tr>
+            <tr>
+              <th>상세요건</th>
+              <td colspan="3" style="line-height: 1.3;">■ 라피아노 용인공세 팀장/팀원  모집 ■<br/><br/>◆ 파격적인 조건 변경 ◆<br/><br/>- 파격할인 + 잔금유예 43%~46% (4년 적용)<br/><br/>- 실입주 비용 마이너스4,000만원 ~ 0원으로 입주가능!!<br/><br/>- 대출은행 섭외 완료 60%~ 최대 6억 가능<br/><br/>◆ 팀 수수료 ◆<br/>- 3,000만원<br/><br/>- 4월 8일  투입 <br/><br/>파격적인 조건변경으로 새롭게 시작합니다 단일본부<br/>소수인원모집으로 일하시는분  벌수  있는 현장조건 입니다<br/><br/>1833-8807<br/>문의사항은 언제든지 편하게 연락 주시기 바랍니다.</td>
+            </tr>
+            <tr>
+			  
+              <th class="img_promotion" >
+			  	<div class="listImgWrap">
+					<img src="/images/5121688b-057d-4219-86e3-b1572033102b" onerror='this.src="../common/images/ico_logo.svg"' alt="주소">
+                    <span>주소</span>
+				</div>
+			  </th>
+              <td colspan="3" class="img_promotion">
+                  <div class="listImgWrap">
+                    <img src="/images/5121688b-057d-4219-86e3-b1572033102b" onerror='this.src="../common/images/ico_logo.svg"' alt="주소">
+                  </div>
+				  <div class="mapArea" id="sales-map-container" style="height: 350px; width: 100%;"></div>
+              </td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+		<div class="btnCenter_wrap mb100">
+			<div class="doubleBtn">
+				
+				<!-- <button type="button" onclick="javascript:history.back()" class="right w300">이전으로</button> -->
+			</div>
+		</div>     
+
+      </div>
+
+    </section>
+
+
+		<!-- 공통 footer 선언 -->
+		
+
+	<div class="sideBanner_wrap">
+		<div class="banner-item">
+			
+				<a href="https://bright114.co.kr/noticeView/58" target="_blank">
+					<img src="/images/20211119152712814-1158194791" />
+				</a>
+			
+				<a href="https://www.sangga114.co.kr/notice/227" target="_blank">
+					<img src="/images/202205251431297621928566540" />
+				</a>
+			
+<!--				  <a href="#" target="_blank">
+                      <img th:src="@{/common/images/20211119152712814-1158194791.gif}" />
+                  </a>
+                  <a href="#" target="_blank">
+                      <img th:src="@{/common/images/202205251431297621928566540.gif}" />
+                    </a>-->
+		</div>
+		
+		<div class="webzine">
+			<div class="swiper-wrapper">
+				<a class="swiper-slide" href="https://www.sangga114.co.kr/upload/webzine/mrhomes/news80.pdf" target="_blank">
+					<img  src="/common/images/news80.jpg" alt=""/>
+				</a>
+				<a class="swiper-slide" href="https://www.sangga114.co.kr/upload/webzine/mrhomes/news81.pdf" target="_blank">
+					<img  src="/common/images/news81.jpg" alt=""/>
+				</a>
+			</div>
+		</div>
+		<div class="sideConsult">
+			<a href="javascript:sweetAlert.successCustom('서비스 준비중입니다.')">
+				<img src="https://developers.kakao.com/assets/img/about/logos/channel/consult_large_yellow_pc.png" />
+			</a>
+		</div>
+	</div>
+
+	
+	
+	
+
+
+<footer>
+	<div class="container">
+	    <div class="footer_right">
+	        <span class="logo_wrap"></span>
+	    </div>
+	    <div class="footer_left">
+	        <ul class="footer_left_top">
+	            <li><a href="/information/company_chairman">회사소개</a></li>
+	            <li><a href="/information/company_notice">공지사항</a></li>
+	            <li><a href="/information/info_privacy"><b>개인정보취급방침</b></a></li>
+	            <li><a href="/information/info_term_service"><b>이용약관</b></a></li>
+	            <!--<li><a href="/company/sitemap">사이트맵</a></li>-->
+	            <li><a href="/information/info_email_reject">이메일 무단수집거부</a></li>
+	            <li><a href="/adver/adver_info">광고문의</a></li>
+	            <li><a href="/information/info_associate">제휴문의</a></li>
+	        </ul>
+	        <div class="footer_left_bottom">
+	            <span>위탁운영사 : 서울시 서초구 신반포로 45길 9-4  더원빌딩 5층</span>
+	            <ul>
+	                <li>사업자번호 : 109-05-340-44</li>
+	                <li>상호명 : 마인애드</li>
+	                <li>대표자 : 최용석</li>
+	                <li>개인정보관리책임자 : 최용석(종합문의) : 02-540-2442</li>
+	            </ul>
+	            <ul>
+	                <li>전화(등록 및 광고문의) : 02-793-7938</li>
+	                <!-- <li>팩스 : 02-757-7938</li> -->
+	                <li>이메일 : crm@sangga114.co.kr</li>
+	                <li>분양대행 및 개발문의 : 02-3412-8114</li>
+	            </ul>
+	        </div>
+	        <div class="footerText">
+	            상가114는 건설회사, 시행사, 분양사, 중개사무소, 제휴사, 개인회원 등이 제공한 정보를 사이트 상에 기재될 수 있도록 웹 상에 공간을 제공하고 있을 뿐 이므로 당해 정보의 정확성이나 완전성을 보장할 수 없습니다. 따라서, 당해 정보가 소송절차등에 있어서 특정 부동산시가의 정보로 사용된다 하더라도 그 정보의 정확성과 완전성에 대하여 상가114는 보장하지 않으며, 당해 정보를 이용한 거래 및 제반 법적 문제에 대해서도 아무런 책임이 없음을 알려드립니다.
+	        </div>
+	    </div>
+	</div>
+</footer>
+<script>
+	var swiper3 = new Swiper(".webzine", {
+		slidesPerView: "1",
+		spaceBetween: 0,
+		loop: true,
+		slidesPerView : 1,
+		loopAdditionalSlides: 1,
+		autoplay: {
+			delay : 2000,
+			disableOnInteraction: false,
+			pauseOnMouseEnter: true,
+		},
+	});
+</script>
+
+	</div>
+	
+	
+	<!-- 각 페이지별 css 선언 -->
+	
+	<!-- 각 페이지별 script 선언 -->
+	
+<script>
+$(document).ready(function(){
+	/* 헤더 타이틀 설정 */
+	$(document).attr("title", $("#sname").text() + " | "  + $(document).attr("title"));
+	
+  	salesDetailMap(); //매매,임대 상세페이지 카카오맵 출력
+  	$(window).resize(function(){
+    	salesDetailMap();
+  	});
+
+    // 마우스 오른쪽 클릭 방지
+    document.addEventListener('contextmenu', function (e) {
+        e.preventDefault();
+    });
+
+    // 복사 및 소스보기 관련 단축키 방지
+    document.addEventListener('keydown', function (e) {
+        if (e.ctrlKey || e.metaKey) {
+            const key = e.key.toLowerCase();
+
+            // 복사(C), 저장(S), 소스보기(U), 전체선택(A), 인쇄(P)
+            if (['c', 's', 'u', 'a', 'p'].includes(key)) {
+                e.preventDefault();
+            }
+        }
+
+        // 개발자 도구(F12)
+        if (e.key === 'F12') {
+            e.preventDefault();
+        }
+    });
+});
+</script>
+
+
+</body>
+<script>
+$(document).ready(function() {
+		console.log(`
+%c███╗   ██╗████████╗ ██████╗ ███╗   ██╗
+%c████╗  ██║╚══██╔══╝██╔═══██╗████╗  ██║
+%c██╔██╗ ██║   ██║   ██║   ██║██╔██╗ ██║
+%c██║╚██╗██║   ██║   ██║   ██║██║╚██╗██║
+%c██║ ╚████║   ██║   ╚██████╔╝██║ ╚████║
+`, "color:#de8b34", "color:#deab45", "color:#debc4e", "color:#dec854", "color:#dfd75c")
+		var responseMessage = "";
+		if((responseMessage != null) && (responseMessage != "")){
+
+			var message = responseMessage.replace(/&quot;/g, '"');
+			message = JSON.parse(message);
+			if(message.status == 'success')
+				sweetAlert.successCustom(message.body);
+			else if(message.status == 'info')
+				sweetAlert.infoCustom(message.body);
+			else if(message.status == 'warning')
+				sweetAlert.warningCustom(message.body);
+			else if(message.status == 'error')
+				sweetAlert.errorCustom(message.body);
+		}
+		
+	$(document).on("click", "#btn_logout", function(){
+		sweetAlert.qustionReplaceCustom("로그아웃 하시겠습니까?", "/logout");
+	});
+});
+</script>
+</html>
